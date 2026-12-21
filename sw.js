@@ -1,4 +1,4 @@
-const VERSION = 'tours-pilot-v009';
+const VERSION = 'tours-pilot-v010';
 const CACHE = `${VERSION}:${self.registration.scope}`;
 const SHELL = ['./','./index.html','./app.js','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting())));

@@ -63,6 +63,7 @@ button{font-family:inherit;cursor:pointer;border:none;border-radius:10px;font-si
 .toast{position:fixed;bottom:84px;right:14px;left:14px;background:#1c2b23;color:#fff;padding:12px 14px;border-radius:10px;font-size:14px;text-align:center;z-index:15;display:none}
 .syncln{font-size:12px;color:var(--mut);text-align:center;margin-top:8px}
 @media print{header.app,.nav,.noprint{display:none!important}body{background:#fff}main{margin:0;max-width:none}}
+.manage-staff-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.manage-staff-actions .btn{width:auto;min-height:44px;padding:5px 12px;flex:initial}.manage-zone-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px;align-items:stretch}.manage-zone-actions .btn{margin:0;padding:8px;min-height:48px}
 </style>
 <style>
 .preview-note{padding:10px 12px;margin:0 0 12px;border:1px solid #dacfae;border-radius:10px;background:#fbf5e7;color:#654a17;font-size:13px;line-height:1.5}
@@ -75,6 +76,7 @@ button{font-family:inherit;cursor:pointer;border:none;border-radius:10px;font-si
 .tgl .on-x[aria-pressed=true],.c-x{background:#e9edf1;color:#354351;border-color:#5c6f64;font-weight:700}
 .counter{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.counter div{font-size:12px;padding:7px 4px;line-height:1.45}.counter .c-x{grid-column:1/-1}
 .photo-preview{margin-block:8px}.report-link{display:block;width:100%;text-align:start;color:inherit}.report-link span{display:block}.detail-tools{flex-wrap:wrap;margin-bottom:12px}.detail-tools button{min-height:44px}.detail-tools [data-action=print]{flex-basis:55%}
+.manage-staff-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.manage-staff-actions .btn{width:auto;min-height:44px;padding:5px 12px;flex:initial}.manage-zone-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px;align-items:stretch}.manage-zone-actions .btn{margin:0;padding:8px;min-height:48px}
 </style>
 <style id="report-css">
 @page{size:A4;margin:13mm 14mm}
@@ -97,6 +99,7 @@ button{font-family:inherit;cursor:pointer;border:none;border-radius:10px;font-si
 .print-controls{text-align:center;padding:10px}.print-controls button{font:700 14px Tahoma,Arial,sans-serif;padding:12px 18px;border:0;border-radius:8px;color:#fff;background:#0b6b3a;cursor:pointer}
 @media screen and (max-width:525px){.print-page .print-report{margin:8px}.print-report{padding:10px}.details-grid{grid-template-columns:1fr}.name-grid{grid-template-columns:1fr}.name-box li{padding:4px 0}}
 @media print{body.print-page{background:#fff}.print-controls{display:none!important}.print-report,.print-page .print-report{border:0;border-radius:0;margin:0;padding:0;max-width:none}.print-report+.print-report{break-before:page}.report-heading,.report-section h2,.name-box h3{print-color-adjust:exact;-webkit-print-color-adjust:exact}.name-grid{display:block;column-count:3;column-gap:7px}.name-box{display:block;break-inside:avoid;margin-bottom:5px}.report-photos img{max-height:138px}}
+.manage-staff-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.manage-staff-actions .btn{width:auto;min-height:44px;padding:5px 12px;flex:initial}.manage-zone-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px;align-items:stretch}.manage-zone-actions .btn{margin:0;padding:8px;min-height:48px}
 </style>
 
 <link rel="manifest" href="./manifest.webmanifest">
@@ -105,6 +108,7 @@ button{font-family:inherit;cursor:pointer;border:none;border-radius:10px;font-si
 <meta name="referrer" content="no-referrer">
 <style>
 html{overflow-wrap:anywhere} .syncstate{margin:0 0 12px} .syncstate [data-kind="ok"]{color:#125d48}.syncstate [data-kind="warn"]{color:#764612}.syncstate [data-kind="bad"]{color:#9e2424}.syncstate [data-kind]{font-weight:bold}.preview-note:empty{display:none}.login-card{max-width:480px;margin-inline:auto}.btn:disabled{opacity:.58;cursor:not-allowed}.detail-tools{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.detail-tools button{width:100%;white-space:nowrap;min-width:0;min-height:44px}.detail-tools [data-action="print"]{grid-column:1/-1;grid-row:2}.detail-tools [data-action="edit"]{grid-column:2;grid-row:1}.detail-tools [data-action="delete"]{grid-column:3;grid-row:1}.doc-note{padding:10px;background:#fff5dd;font-size:.85em;text-align:center}
+.manage-staff-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.manage-staff-actions .btn{width:auto;min-height:44px;padding:5px 12px;flex:initial}.manage-zone-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px;align-items:stretch}.manage-zone-actions .btn{margin:0;padding:8px;min-height:48px}
 </style></head>
 <body>
 <div id="root"><main class="card">جارٍ تحميل تطبيق الجولات…</main></div>
